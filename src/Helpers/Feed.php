@@ -2,11 +2,11 @@
 
 namespace Toast\XMLFeed;
 
-use SilverStripe\ORM\ArrayList;
-use SilverStripe\View\ArrayData;
 use Psr\SimpleCache\CacheInterface;
 use SilverStripe\Core\Config\Config;
 use SilverStripe\Core\Injector\Injector;
+use SilverStripe\Model\List\ArrayList;
+use SilverStripe\Model\ArrayData;
 
 
 class Feed 
